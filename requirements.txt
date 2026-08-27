@@ -1,0 +1,20 @@
+# OSITS dependencies
+# Runtime: Python 3.9+
+
+# Core numerical computation
+numpy>=1.24
+pandas>=2.0
+
+# Statistical analysis
+scipy>=1.10
+
+# Visualization
+matplotlib>=3.7
+
+# --- Optional dependencies ---
+# Real LLM API access (openai backend)
+# openai>=1.0
+# Deep learning / LoRA fine-tuning (optional)
+# torch>=2.0
+# Vector retrieval acceleration (optional, paper mentions FAISS)
+# faiss-cpu>=1.7

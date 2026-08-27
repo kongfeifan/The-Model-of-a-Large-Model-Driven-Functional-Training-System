@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Data and output (generated synthetic data and figures are not committed)
+data/raw/*
+data/processed/*
+data/synthetic/*
+output/
+checkpoints/*
+!output/.gitkeep
+!checkpoints/.gitkeep
+
+# IDE / system
+.idea/
+.vscode/
+.DS_Store
+
+# Test and cache
+.pytest_cache/
+.ipynb_checkpoints/
